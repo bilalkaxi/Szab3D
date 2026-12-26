@@ -1,0 +1,6 @@
+{
+  "name": "SZABIST Islamabad 3D Campus Explorer",
+  "description": "Interactive 3D campus explorer for SZABIST University Islamabad (Sector H-8/4) with walk, third-person, fly, and top-down map modes, navigation, and enterable buildings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
